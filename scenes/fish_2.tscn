@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://8lm087gkc750"]
+
+[ext_resource type="Texture2D" uid="uid://d3ptr220px2m7" path="res://assets/kenney_platformerpack/PNG/Enemies/fishGreen.png" id="1_4gr5b"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_50nj8"]
+radius = 39.991512
+height = 103.95504
+
+[node name="fish2" type="Area2D" unique_id=334255071]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1745418667]
+texture = ExtResource("1_4gr5b")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=586643101]
+position = Vector2(-5, 0)
+rotation = -1.5501955
+shape = SubResource("CapsuleShape2D_50nj8")

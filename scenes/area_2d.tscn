@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://ba17x57pgf1mx"]
+
+[ext_resource type="Script" uid="uid://dl56ukgjtgejx" path="res://scenes/area_2d.gd" id="1_svk5y"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nsakb"]
+size = Vector2(102, 102)
+
+[node name="Area2D" type="Area2D" unique_id=1388977622]
+script = ExtResource("1_svk5y")
+sceneName = "WinScreen"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2043956355]
+position = Vector2(41, 41)
+shape = SubResource("RectangleShape2D_nsakb")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

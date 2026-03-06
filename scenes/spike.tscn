@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://t2jw4e6f57e3"]
+
+[ext_resource type="Texture2D" uid="uid://dvv3mspleuvvy" path="res://assets/kenney_platformerpack/PNG/Enemies/saw.png" id="1_ljd5v"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_7a7y0"]
+radius = 56.22277
+
+[node name="spike" type="Area2D" unique_id=64480518]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=817117760]
+texture = ExtResource("1_ljd5v")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1198883424]
+shape = SubResource("CircleShape2D_7a7y0")

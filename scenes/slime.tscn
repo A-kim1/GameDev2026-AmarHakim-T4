@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://8kyflqnqle00"]
+
+[ext_resource type="Texture2D" uid="uid://diq4br7762iwo" path="res://assets/kenney_platformerpack/PNG/Enemies/slimeBlock_dead.png" id="1_371uh"]
+[ext_resource type="Script" uid="uid://ckmttsaqywe6o" path="res://scenes/slime.gd" id="1_p2gj0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_p2gj0"]
+size = Vector2(95, 94)
+
+[node name="slime" type="Area2D" unique_id=1940324157]
+script = ExtResource("1_p2gj0")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1307181982]
+texture = ExtResource("1_371uh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1629038894]
+position = Vector2(-0.5, 18)
+shape = SubResource("RectangleShape2D_p2gj0")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

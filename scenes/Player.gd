@@ -1,9 +1,11 @@
 extends CharacterBody2D
 
 @export var speed: int = 400
-@export var gravity: int = 1200
-@export var jump_speed: int = -400
+@export var gravity: int = 900
+@export var jump_speed: int = -600
 
+func _ready() -> void:
+	add_to_group("player")
 
 func get_input():
 	velocity.x = 0
@@ -34,3 +36,13 @@ func _process(_delta):
 			$Sprite2D.flip_h = false
 		else:
 			$Sprite2D.flip_h = true
+
+
+func _on_spike_body_entered(body: Node2D) -> void:
+	if body.name == "Player":
+		get_tree().change_scene_to_file("res://scenes/LoseScreen.tscn")
+
+
+func _on_fish_body_entered(body: Node2D) -> void:
+	if body.name == "Player":
+		get_tree().change_scene_to_file("res://scenes/LoseScreen.tscn")
